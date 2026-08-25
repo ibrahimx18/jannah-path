@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1B5E20"
+    android:padding="12dp">
+
+    <!-- TOP ROW: Title (left) + Prayer info (right) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="4dp">
+
+        <!-- Left: Daily Quran title -->
+        <TextView
+            android:id="@+id/widget_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|start"
+            android:text="Daily Quran"
+            android:textColor="#FFFFFF"
+            android:textSize="12dp"
+            android:textStyle="bold" />
+
+        <!-- Right: Prayer info compact -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end|center_vertical">
+
+            <!-- Arabic prayer name -->
+            <TextView
+                android:id="@+id/next_prayer_arabic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:text="الفجر"
+                android:textColor="#A5D6A7"
+                android:textSize="5dp"
+                android:textStyle="bold" />
+
+            <!-- Prayer name + time together -->
+            <TextView
+                android:id="@+id/next_prayer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Fajr"
+                android:textColor="#A5D6A7"
+                android:textSize="5dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:text="·"
+                android:textColor="#A5D6A7"
+                android:textSize="5dp" />
+
+            <TextView
+                android:id="@+id/next_prayer_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:text="5:30"
+                android:textColor="#FFFFFF"
+                android:textSize="5dp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/time_remaining"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="in 2h"
+                android:textColor="#C8E6C9"
+                android:textSize="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Divider -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#388E3C"
+        android:layout_marginBottom="4dp"
+        android:text="" />
+
+    <!-- VERSE SECTION -->
+    <TextView
+        android:id="@+id/verse_arabic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
+        android:textColor="#FFFFFF"
+        android:textSize="8dp"
+        android:lineSpacingExtra="1dp" />
+
+    <TextView
+        android:id="@+id/verse_translation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:text="In the name of Allah, the Most Gracious, the Most Merciful"
+        android:textColor="#C8E6C9"
+        android:textSize="6dp"
+        android:maxLines="3" />
+
+    <TextView
+        android:id="@+id/verse_surah"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Al-Fatiha 1:1"
+        android:textColor="#A5D6A7"
+        android:textSize="5dp" />
+
+    <!-- DUA SECTION -->
+    <TextView
+        android:id="@+id/hadith_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً"
+        android:textColor="#E8F5E9"
+        android:textSize="7dp"
+        android:maxLines="2" />
+
+    <TextView
+        android:id="@+id/dua_translation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Our Lord, give us good in this world..."
+        android:textColor="#C8E6C9"
+        android:textSize="6dp"
+        android:maxLines="2" />
+
+    <TextView
+        android:id="@+id/hadith_source"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Quran 2:201"
+        android:textColor="#81C784"
+        android:textSize="5dp" />
+
+</LinearLayout>
