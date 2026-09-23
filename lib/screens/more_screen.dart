@@ -5,6 +5,13 @@ import '../services/hijri_date.dart';
 import '../settings_page.dart';
 import '../services/prayer_time_service.dart';
 import 'hisnul_muslim_screen.dart';
+import 'hadith_library_screen.dart';
+import 'prayer_tracker_screen.dart';
+import 'quran_audio_screen.dart';
+import 'islamic_calendar_screen.dart';
+import 'mosque_finder_screen.dart';
+import 'prophet_stories_screen.dart';
+import 'zakat_calculator_screen.dart';
 
 class MoreScreen extends StatelessWidget {
   const MoreScreen({super.key});
@@ -35,6 +42,118 @@ class MoreScreen extends StatelessWidget {
             onTap: () {
               Navigator.push(context, MaterialPageRoute(
                 builder: (_) => const HisnulMuslimScreen(),
+              ));
+            },
+          ),
+          const SizedBox(height: 8),
+
+          // Hadith Library
+          _buildMenuCard(
+            context,
+            theme,
+            icon: Iconsax.book_1,
+            color: const Color(0xFF00695C),
+            title: 'Hadith Library',
+            subtitle: 'Bukhari, Muslim, Abu Dawud, Tirmidhi & more',
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(
+                builder: (_) => const HadithLibraryScreen(),
+              ));
+            },
+          ),
+          const SizedBox(height: 8),
+
+          // Prayer Tracker
+          _buildMenuCard(
+            context,
+            theme,
+            icon: Iconsax.tick_circle,
+            color: const Color(0xFF2E7D32),
+            title: 'Prayer Tracker',
+            subtitle: 'Track your daily prayers & streak',
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(
+                builder: (_) => const PrayerTrackerScreen(),
+              ));
+            },
+          ),
+          const SizedBox(height: 8),
+
+          // Islamic Calendar
+          _buildMenuCard(
+            context,
+            theme,
+            icon: Iconsax.calendar_2,
+            color: const Color(0xFF1565C0),
+            title: 'Islamic Calendar',
+            subtitle: 'Hijri calendar with key dates',
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(
+                builder: (_) => const IslamicCalendarScreen(),
+              ));
+            },
+          ),
+          const SizedBox(height: 8),
+
+          // Zakat Calculator
+          _buildMenuCard(
+            context,
+            theme,
+            icon: Iconsax.calculator,
+            color: const Color(0xFFE65100),
+            title: 'Zakat Calculator',
+            subtitle: 'Calculate your annual Zakat (2.5%)',
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(
+                builder: (_) => const ZakatCalculatorScreen(),
+              ));
+            },
+          ),
+          const SizedBox(height: 8),
+
+          // Quran Audio
+          _buildMenuCard(
+            context,
+            theme,
+            icon: Iconsax.audio_square,
+            color: const Color(0xFF6A1B9A),
+            title: 'Quran Audio',
+            subtitle: 'Listen to recitations by famous Qaris',
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(
+                builder: (_) => const QuranAudioScreen(),
+              ));
+            },
+          ),
+          const SizedBox(height: 8),
+
+          // Mosque Finder
+          _buildMenuCard(
+            context,
+            theme,
+            icon: Iconsax.location,
+            color: const Color(0xFF0277BD),
+            title: 'Mosque Finder',
+            subtitle: 'Find nearby mosques & prayer facilities',
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(
+                builder: (_) => const MosqueFinderScreen(),
+              ));
+            },
+          ),
+          const SizedBox(height: 8),
+
+          // Stories of the Prophets
+          _buildMenuCard(
+            context,
+            theme,
+            icon: Iconsax.book,
+            color: const Color(0xFF8D6E63),
+            title: 'Stories of the Prophets',
+            subtitle: 'Qisas al-Anbiya — Prophetic narratives',
+            onTap: () {
+              Navigator.push(context, MaterialPageRoute(
+                builder: (_) => const ProphetStoriesScreen(),
               ));
             },
           ),
@@ -84,13 +203,13 @@ class MoreScreen extends StatelessWidget {
             icon: Iconsax.information,
             color: theme.colorScheme.secondary,
             title: 'About Jannah Path',
-            subtitle: 'Version 4.0.0',
+            subtitle: 'Version 5.0.0',
             onTap: () {
               showAboutDialog(
                 context: context,
                 applicationName: 'Jannah Path',
-                applicationVersion: '4.0.0',
-                applicationLegalese: 'A comprehensive Islamic companion app.\nPrayer times, Quran, Qibla, Tasbih & more.',
+                applicationVersion: '5.0.0',
+                applicationLegalese: 'A comprehensive Islamic companion app.\nPrayer times, Quran, Qibla, Tasbih, Hadith Library, Zakat Calculator & more.',
               );
             },
           ),
